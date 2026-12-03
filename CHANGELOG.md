@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.14.13](https://github.com/beauraines/rtm-cli/compare/v1.14.12...v1.14.13) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps:** bump open from 8.4.2 to 11.0.4 ([#201](https://github.com/beauraines/rtm-cli/issues/201)) ([72fd767](https://github.com/beauraines/rtm-cli/commit/72fd767f1891cd1dd76e71e5933e7179538d1e2c)), closes [#364](https://github.com/beauraines/rtm-cli/issues/364) [#372](https://github.com/beauraines/rtm-cli/issues/372)
+
 ### [1.14.12](https://github.com/beauraines/rtm-cli/compare/v1.14.11...v1.14.12) (2026-11-08)
 
 
