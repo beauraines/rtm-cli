@@ -17,8 +17,6 @@
   },
   "main": "src/utils/index.js",
   "scripts": {
-    "postversion": "npm run build",
-    "build": "node build.js",
     "test": "jest --passWithNoTests",
     "lint": "eslint src",
     "lintfix": "eslint src --fix",
@@ -54,18 +52,8 @@
     "window-size": "^1.1.0"
   },
   "devDependencies": {
-    "archiver": "^5.3.1",
     "eslint": "^10.0.2",
     "eslint-plugin-jest": "^29.0.1",
-    "jest": "^30.0.4",
-    "pkg": "^5.8.0"
-  },
-  "pkg": {
-    "scripts": [
-      "config.json",
-      "src/cmd/*.js"
-    ],
-    "targets": "latest-linux-x64,latest-macos-x64,latest-win-x64",
-    "out": "./bin"
+    "jest": "^30.0.4"
   }
 }
