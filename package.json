@@ -19,9 +19,7 @@
   "scripts": {
     "test": "jest --passWithNoTests",
     "lint": "eslint src",
-    "lintfix": "eslint src --fix",
-    "release": "standard-version",
-    "should-release": "should-release"
+    "lintfix": "eslint src --fix"
   },
   "repository": {
     "type": "git",
@@ -47,8 +45,6 @@
     "ora": "^5.0.0",
     "prompt-sync": "^4.2.0",
     "rrule": "^2.8.1",
-    "should-release": "^1.2.0",
-    "standard-version": "^9.5.0",
     "window-size": "^1.1.0"
   },
   "devDependencies": {
