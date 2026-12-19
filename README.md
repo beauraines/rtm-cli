@@ -40,13 +40,6 @@ which will install the executable `rtm` into your `$PATH`.
 
 **Note:** RTM CLI requires Node version >= 7.5.0
 
-### Executable Releases
-
-Standalone executables, that do not require a pre-existing installation of Node,
-are available in the [Releases](https://github.com/dwaring87/rtm-cli/releases)
-page. **I do not intend to continue this in my fork.**
-
-
 ## Usage
 
 The main usage of the program:
