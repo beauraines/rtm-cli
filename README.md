@@ -1,6 +1,8 @@
 Remember The Milk Command Line Interface
 ========================================
 
+> **Maintenance notice:** `rtm-cli` is no longer actively maintained. [Read the project status announcement](https://github.com/beauraines/rtm-cli/issues/218).
+
 **node module:** [rtm-cli](https://www.npmjs.com/package/@beauraines/rtm-cli)<br />
 **GitHub repo:** [beauraines/rtm-cli](https://github.com/beauraines/rtm-cli)
 
@@ -17,7 +19,7 @@ manager.
 
 ![](https://raw.githubusercontent.com/beauraines/rtm-cli/master/screens/ls.png)
 
-This is a fork of [dwaring87/rtm-cli](https://github.com/dwaring87/rtm-cli) so that I can maintain, modernize and add features. Your contributions are welcome!
+This is a fork of [dwaring87/rtm-cli](https://github.com/dwaring87/rtm-cli).
 
 This fork and [beauraines/rtm-api](https://github.com/beauraines/rtm-api) includes
 
