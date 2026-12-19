@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file. Releases are managed by [release-please](https://github.com/googleapis/release-please); use [Conventional Commits](https://www.conventionalcommits.org/) for commit messages.
 
+## [1.14.14](https://github.com/beauraines/rtm-cli/compare/v1.14.13...v1.14.14) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** Eslint globals ([#217](https://github.com/beauraines/rtm-cli/issues/217)) ([5fb0e58](https://github.com/beauraines/rtm-cli/commit/5fb0e584c0a9f5166ff078db7137d38c008193b4))
+* **deps:** upgrade rtm-api to latest ([e519850](https://github.com/beauraines/rtm-cli/commit/e519850901e98e0ecafdbd5d1cf83a8bbd80b783))
+* **dev-deps:** missing eslint dependencies ([e6592c4](https://github.com/beauraines/rtm-cli/commit/e6592c4d36e9d340113fe3e1e7107d529dc29d07))
+* remove deprecated pkg packaging ([#214](https://github.com/beauraines/rtm-cli/issues/214)) ([666dd8d](https://github.com/beauraines/rtm-cli/commit/666dd8d49df1aa5f219c512bed62f9218a904427))
+
 ### [1.14.13](https://github.com/beauraines/rtm-cli/compare/v1.14.12...v1.14.13) (2026-12-03)
 
 
