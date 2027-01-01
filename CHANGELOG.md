@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. Releases are managed by [release-please](https://github.com/googleapis/release-please); use [Conventional Commits](https://www.conventionalcommits.org/) for commit messages.
 
+## [1.14.15](https://github.com/beauraines/rtm-cli/compare/v1.14.14...v1.14.15) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** bump js-yaml from 3.15.2 to 3.16.0 ([33322d4](https://github.com/beauraines/rtm-cli/commit/33322d40d88a632a18e18a61c8a3db5738f67d0d))
+* **deps:** bump js-yaml from 3.15.2 to 3.16.0 ([#222](https://github.com/beauraines/rtm-cli/issues/222)) ([5ac8004](https://github.com/beauraines/rtm-cli/commit/5ac8004c95d2f238e65d74b4e5fb87e5dc117f10))
+
 ## [1.14.14](https://github.com/beauraines/rtm-cli/compare/v1.14.13...v1.14.14) (2026-12-19)
 
 
